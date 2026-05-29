@@ -1,0 +1,8 @@
+{
+    "db_user": "postgres",
+    "db_pass": "1234",
+    "db_host": "localhost",
+    "db_port": 5432,
+    "db_name": "coffee_shop_db",
+    "pg_dump_path": "pg_dump"
+}
